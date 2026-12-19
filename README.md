@@ -20,9 +20,7 @@
 
 ## 🧭 À propos
 
-<p align="center">
-  <img src="assets/avatar.png" width="180" alt="Portrait de Dauphin Ngatsé" />
-</p>
+
 
 ### 👋 Salut, moi c'est Dauphin
 

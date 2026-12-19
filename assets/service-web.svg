@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="260" viewBox="0 0 420 260" role="img" aria-label="Sites &amp; applications web">
+  <defs>
+    <linearGradient id="cardBg01" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f0d"/>
+      <stop offset="1" stop-color="#070a08"/>
+    </linearGradient>
+    <radialGradient id="cardGlow01" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="418.5" height="258.5" rx="18" fill="url(#cardBg01)" stroke="#1f2823" stroke-width="1.5"/>
+  <circle cx="390" cy="10" r="120" fill="url(#cardGlow01)"/>
+  <rect x="28" y="24" width="48" height="48" rx="13" fill="#141208" stroke="#3d320e" stroke-width="1.2"/>
+  <g transform="translate(28, 24)" fill="none" stroke="#fbbf24" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="10" y="13" width="28" height="22" rx="4"/>
+    <line x1="10" y1="20" x2="38" y2="20"/>
+    <circle cx="15" cy="16.5" r="1.1" fill="#fbbf24" stroke="none"/>
+    <circle cx="19" cy="16.5" r="1.1" fill="#fbbf24" stroke="none"/>
+    <path d="M18 26 l-3.5 3.5 l3.5 3.5 M30 26 l3.5 3.5 l-3.5 3.5 M26 25.5 l-4 8"/>
+  </g>
+  <text x="392" y="44" text-anchor="end" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="600" letter-spacing="2.2" fill="#8a958f">01 · WEB</text>
+  <text x="392" y="64" text-anchor="end" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="500" letter-spacing="1.4" fill="#fbbf24" opacity="0.88">SERVICE</text>
+  <text x="28" y="121" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="-0.4" fill="#f6f8f7">Sites &amp; applications web</text>
+  <text x="28" y="151" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#a7b0aa">Vitrines, espaces clients &amp; plateformes</text>
+  <text x="28" y="174" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#a7b0aa">métier — rapides, responsives, sécurisées.</text>
+  <text x="28" y="208" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="600" fill="#fbbf24" opacity="0.94">Next.js · React · API REST</text>
+  <line x1="28" y1="225" x2="392" y2="225" stroke="#1a211d" stroke-width="1"/>
+  <text x="28" y="247" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="600" fill="#e8ece9">Découvrir le service</text>
+  <path d="M350 242.5 h28 m-7 -6 l7 6 l-7 6" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

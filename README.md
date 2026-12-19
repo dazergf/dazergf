@@ -158,7 +158,7 @@ Pour un business physique monté à trois associés, une plateforme collaborativ
 ## 📊 Mon activité GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dazergf&amp;show_icons=true&amp;locale=fr&amp;bg_color=0a0c0b&amp;title_color=fbbf24&amp;text_color=e5e7eb&amp;icon_color=fbbf24&amp;border_color=2a2f2b&amp;include_all_commits=true&amp;rank_icon=github" width="431" alt="Statistiques GitHub de Dauphin Ngatsé" />
+  <img src="https://github-readme-stats.vercel.app/api?username=dazergf&amp;show_icons=true&amp;locale=fr&amp;bg_color=0a0c0b&amp;title_color=fbbf24&amp;text_color=e5e7eb&amp;icon_color=fbbf24&amp;border_color=2a2f2b&amp;rank_icon=github" width="431" alt="Statistiques GitHub de Dauphin Ngatsé" />
   &nbsp;
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dazergf&amp;layout=compact&amp;locale=fr&amp;bg_color=0a0c0b&amp;title_color=fbbf24&amp;text_color=e5e7eb&amp;border_color=2a2f2b&amp;langs_count=6" width="327" alt="Langages les plus utilisés" />
 </p>
